@@ -1,9 +1,9 @@
 
 <div align="center">
-
-<img src="docs/images/banner-arenajuara.png" width="100%" alt="ArenaJuara Banner">
-
-# 🏟️ ArenaJuara
+  <img src="docs/images/banner-arenajuara.png"
+       width="100%"
+       alt="ArenaJuara Banner">
+</div>
 
 ### Sistem Booking Lapangan Olahraga Multi-Cabang Berbasis Web
 

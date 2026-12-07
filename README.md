@@ -1,15 +1,14 @@
-
 <div align="center">
   <img src="docs/images/banner-arenajuara.png"
        width="100%"
        alt="ArenaJuara Banner">
-</div>
 
-### Sistem Booking Lapangan Olahraga Multi-Cabang Berbasis Web
 
-**Main Nyaman, Booking Gampang!**
+    ### Sistem Booking Lapangan Olahraga Multi-Cabang Berbasis Web
 
-Platform pemesanan lapangan olahraga yang memudahkan pelanggan memilih lapangan, menentukan jadwal, dan melakukan pembayaran secara online.
+    **Main Nyaman, Booking Gampang!**
+
+    Platform pemesanan lapangan olahraga yang memudahkan pelanggan memilih lapangan, menentukan jadwal, dan melakukan pembayaran secara online.
 
 <br>
 

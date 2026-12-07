@@ -1,11 +1,17 @@
 
-# ArenaJuara
-
-### Sistem Booking Lapangan Olahraga Multi-Cabang Berbasis Web (Laravel)
-
 <div align="center">
 
-[Kenapa ArenaJuara](#kenapa-arenajuara) • [Fitur](#fitur-per-modul) • [Arsitektur](#arsitektur) • [Instalasi](#menjalankan-secara-lokal) • [Dokumentasi](#dokumentasi-proyek)
+<img src="docs/images/banner-arenajuara.png" width="100%" alt="ArenaJuara Banner">
+
+# 🏟️ ArenaJuara
+
+### Sistem Booking Lapangan Olahraga Multi-Cabang Berbasis Web
+
+**Main Nyaman, Booking Gampang!**
+
+Platform pemesanan lapangan olahraga yang memudahkan pelanggan memilih lapangan, menentukan jadwal, dan melakukan pembayaran secara online.
+
+<br>
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -15,152 +21,239 @@
 
 </div>
 
-> [!NOTE]
-> Repository ini berisi source code aplikasi web Laravel **ArenaJuara** untuk mengelola pemesanan lapangan olahraga multi-cabang, dilengkapi dashboard statistik per cabang, pelunasan pembayaran, dan ekspor laporan ke Excel.
-
-| 🏢 Manajemen Cabang | 🏟️ Kelola Lapangan | 📊 Dashboard & Laporan | 🗄️ Arsitektur |
-| :---: | :---: | :---: | :---: |
-| **CRUD Cabang** | **CRUD Lapangan** | **Filter Cabang & Excel** | **Laravel MVC + MySQL** |
-
 ---
 
-## Daftar Isi
+## 📌 Tentang ArenaJuara
 
-- [Kenapa ArenaJuara](#kenapa-arenajuara)
-- [Fitur per Modul](#fitur-per-modul)
-- [Arsitektur](#arsitektur)
-- [Role & Akses](#role--akses)
-- [Keamanan](#keamanan)
-- [Tech Stack](#tech-stack)
-- [Struktur Proyek](#struktur-proyek)
-- [Menjalankan Secara Lokal](#menjalankan-secara-lokal)
-- [Push Perubahan ke GitHub](#push-perubahan-ke-github)
-- [Dokumentasi Proyek](#dokumentasi-proyek)
+ArenaJuara merupakan aplikasi booking lapangan olahraga berbasis web yang dirancang untuk mempermudah proses pemesanan dan pengelolaan lapangan olahraga dari berbagai cabang.
 
----
+Aplikasi ini memiliki dua jenis pengguna, yaitu pelanggan dan admin.
 
-## Kenapa ArenaJuara?
+Pelanggan dapat melihat daftar lapangan, memilih cabang, menentukan jadwal, mengisi formulir booking, serta melakukan pembayaran uang muka (DP).
 
-Pengelolaan jadwal penyewaan lapangan olahraga di banyak cabang sering mengalami masalah seperti bentrok jadwal, pencatatan transaksi yang terpisah, serta proses rekap pendapatan yang masih dilakukan secara manual.
+Sementara itu, admin dapat mengelola data cabang dan lapangan, memantau transaksi, melihat pemasukan berdasarkan cabang, memproses pelunasan, serta mengunduh laporan keuangan dalam format Excel.
 
-**ArenaJuara** hadir untuk menyatukan proses tersebut dalam satu aplikasi web.
+## ✨ Fitur Utama
 
-Pelanggan dapat memilih cabang, menentukan lapangan dan jadwal, melakukan pembayaran, serta melihat bukti transaksi. Sementara itu, admin dapat mengelola data cabang dan lapangan, memantau statistik, memproses pelunasan, serta mengunduh laporan Excel berdasarkan cabang yang dipilih.
-
----
-
-## Fitur per Modul
-
-| Modul | Yang Bisa Dilakukan |
+| Fitur | Keterangan |
 | :--- | :--- |
-| 🏟️ **Booking & Pembayaran Pelanggan** | Memilih cabang, lapangan, jadwal booking, melakukan pembayaran, dan melihat struk transaksi. |
-| 🏢 **Manajemen Cabang** | Menambah, melihat, mengubah, dan menghapus data cabang (`kelola-cabang`). |
-| ⚽ **Manajemen Lapangan** | Menambah, mengedit, mengelola, dan menghapus data lapangan berdasarkan cabang. |
-| 📈 **Dashboard Admin Multi-Cabang** | Memfilter statistik pendapatan, transaksi, dan jadwal berdasarkan cabang atau seluruh cabang. |
-| 🧾 **Pelunasan & Struk Lunas** | Memproses pelunasan tagihan booking dan menampilkan bukti pelunasan. |
-| 📑 **Laporan Excel per Cabang** | Menghasilkan dan mengunduh laporan booking serta pendapatan dalam format Excel berdasarkan cabang. |
+| 🏟️ Booking Lapangan | Pemesanan lapangan secara online |
+| 🏢 Multi-Cabang | Pengelolaan lapangan berdasarkan cabang |
+| 📅 Jadwal Booking | Melihat dan memilih jadwal lapangan |
+| 💳 Pembayaran DP | Pembayaran uang muka booking |
+| 🧾 Struk Transaksi | Menampilkan bukti transaksi pelanggan |
+| 📊 Dashboard Admin | Memantau aktivitas dan pendapatan |
+| ⚽ Kelola Lapangan | Tambah, edit, dan hapus lapangan |
+| 🏢 Kelola Cabang | Mengelola data cabang olahraga |
+| 📈 Laporan Keuangan | Melihat pemasukan berdasarkan cabang |
+| 📑 Export Excel | Mengunduh laporan transaksi |
 
 ---
 
-## Arsitektur
+## 📑 Daftar Isi
 
-### 1. Arsitektur Sistem
+- [Tentang ArenaJuara](#-tentang-arenajuara)
+- [Fitur Utama](#-fitur-utama)
+- [Arsitektur Sistem](#-arsitektur-sistem)
+- [Alur Sistem](#-alur-sistem)
+- [Tampilan Aplikasi](#-tampilan-aplikasi)
+- [Role dan Hak Akses](#-role-dan-hak-akses)
+- [Keamanan Sistem](#-keamanan-sistem)
+- [Tech Stack](#-tech-stack)
+- [Struktur Proyek](#-struktur-proyek)
+- [Instalasi Lokal](#-instalasi-lokal)
+- [Push ke GitHub](#-push-ke-github)
+- [Dokumentasi](#-dokumentasi)
+
+---
+
+## 🏗️ Arsitektur Sistem
+
+ArenaJuara menggunakan arsitektur Monolithic MVC dengan Laravel sebagai framework utama dan MySQL sebagai database.
+
+### Diagram Arsitektur
 
 ```mermaid
 flowchart TD
-    A["👤 Client Browser<br/>(Pelanggan & Admin)"]
-    B["🌐 Web Server<br/>(Apache / XAMPP / Laravel Serve)"]
-    C["⚙️ Application Server<br/>(Laravel MVC, Blade & Tailwind CSS)"]
-    D[("🗄️ MySQL Database")]
-    E[("📁 Local Storage & Public Assets")]
-
-    A -->|HTTP Request| B
-    B --> C
-    C <-->|Eloquent ORM| D
-    C <-->|File & Assets| E
+    A["👤 Pengguna"] --> B["🌐 ArenaJuara Web"]
+    
+    B --> C["Pelanggan"]
+    B --> D["Admin"]
+    
+    C --> E["Pilih Cabang dan Lapangan"]
+    E --> F["Booking Jadwal"]
+    F --> G["Pembayaran DP"]
+    G --> H["Struk Booking"]
+    
+    D --> I["Dashboard Admin"]
+    I --> J["Kelola Cabang dan Lapangan"]
+    I --> K["Data Transaksi"]
+    I --> L["Laporan Keuangan"]
+    
+    H --> M[("MySQL Database")]
+    J --> M
+    K --> M
+    L --> M
+    
+    B --> N["Laravel MVC"]
+    N --> M
 ```
 
-### 2. Alur Booking, Pelunasan & Laporan Multi-Cabang
+### Teknologi Arsitektur
+
+| Komponen | Teknologi |
+| :--- | :--- |
+| Client | Web Browser |
+| Backend | Laravel Framework |
+| Frontend | Blade, Tailwind CSS, JavaScript |
+| Database | MySQL |
+| ORM | Eloquent |
+| Web Server | Apache / Laravel Development Server |
+| Reporting | Excel Export |
+
+### Diagram Alur Booking
 
 ```mermaid
 sequenceDiagram
     actor Pelanggan
-    participant Web as Laravel App (ArenaJuara)
-    participant DB as MySQL Database
-    actor Admin
+    participant Web as ArenaJuara
+    participant DB as MySQL
 
-    Pelanggan->>Web: Pilih cabang, lapangan & jadwal
-    Web->>DB: Cek ketersediaan & simpan booking
-    Web-->>Pelanggan: Tampilkan pembayaran & struk
-
-    Admin->>Web: Login & pilih filter cabang
-    Web->>DB: Ambil statistik, jadwal & transaksi
-    DB-->>Web: Data sesuai filter cabang
-
-    Admin->>Web: Konfirmasi pelunasan
-    Web->>DB: Perbarui status pembayaran
-    Web-->>Admin: Tampilkan struk lunas & laporan Excel
+    Pelanggan->>Web: Membuka website
+    Web-->>Pelanggan: Menampilkan daftar lapangan
+    Pelanggan->>Web: Memilih cabang dan lapangan
+    Pelanggan->>Web: Mengisi formulir booking
+    Web->>DB: Memeriksa dan menyimpan booking
+    DB-->>Web: Data booking tersimpan
+    Web-->>Pelanggan: Menampilkan pembayaran DP
+    Pelanggan->>Web: Melakukan pembayaran
+    Web-->>Pelanggan: Menampilkan struk booking
 ```
-
-### 3. Siklus Status Booking & Pembayaran
-
-```mermaid
-stateDiagram-v2
-    [*] --> MenungguPembayaran: Pelanggan membuat booking
-    MenungguPembayaran --> Lunas: Pembayaran dikonfirmasi
-    MenungguPembayaran --> Dibatalkan: Booking dibatalkan
-    Lunas --> Selesai: Sesi penggunaan lapangan selesai
-    Selesai --> [*]
-    Dibatalkan --> [*]
-```
-
-> [!IMPORTANT]
-> Filter cabang pada Dashboard Admin dan Laporan Excel membantu memisahkan rekap pendapatan serta jadwal antar-cabang agar tidak tercampur.
 
 ---
 
-## Role & Akses
+## 🖥️ Tampilan Aplikasi
 
-| Fitur / Hak Akses | Pelanggan | Admin / Pengelola |
+ArenaJuara memiliki dua bagian utama, yaitu halaman pelanggan dan dashboard admin.
+
+### 👤 A. Tampilan Pelanggan
+
+#### 1. Halaman Utama
+
+Halaman utama merupakan tampilan awal website ArenaJuara. Terdapat informasi aplikasi serta tombol **Lihat Lapangan** dan **Booking Sekarang** untuk memudahkan pelanggan memulai pemesanan.
+
+<div align="center">
+<img src="docs/images/pelanggan-home.png" width="100%" alt="Halaman Utama Pelanggan">
+<p><i>Gambar 1. Halaman Utama ArenaJuara</i></p>
+</div>
+
+#### 2. Daftar Lapangan
+
+Menampilkan daftar lapangan berdasarkan cabang, jenis olahraga, harga sewa, lokasi, dan status ketersediaan. Pelanggan dapat memilih lapangan yang sesuai dengan kebutuhan.
+
+<div align="center">
+<img src="docs/images/pelanggan-lapangan.png" width="100%" alt="Daftar Lapangan">
+<p><i>Gambar 2. Halaman Daftar Lapangan</i></p>
+</div>
+
+#### 3. Formulir Booking dan Pembayaran
+
+Pelanggan mengisi data diri, memilih jadwal pemesanan, dan melanjutkan proses pembayaran uang muka (DP). Setelah proses booking, pelanggan dapat melihat bukti transaksi.
+
+<div align="center">
+<img src="docs/images/pelanggan-booking.png" width="100%" alt="Formulir Booking">
+<p><i>Gambar 3. Formulir Booking dan Pembayaran</i></p>
+</div>
+
+---
+
+### 🔐 B. Tampilan Admin
+
+#### 1. Dashboard Admin
+
+Dashboard admin digunakan untuk memantau aktivitas ArenaJuara, meliputi pendapatan, aktivitas booking, total transaksi, serta informasi pemasukan berdasarkan cabang yang dipilih.
+
+<div align="center">
+<img src="docs/images/admin-dashboard.png" width="100%" alt="Dashboard Admin">
+<p><i>Gambar 4. Dashboard Admin</i></p>
+</div>
+
+#### 2. Data Transaksi
+
+Halaman ini menampilkan data transaksi pelanggan, total tagihan, status pembayaran, serta tindakan untuk menampilkan informasi pembayaran dan melihat struk transaksi.
+
+<div align="center">
+<img src="docs/images/admin-transaksi.png" width="100%" alt="Data Transaksi">
+<p><i>Gambar 5. Data Transaksi</i></p>
+</div>
+
+#### 3. Kelola Lapangan
+
+Admin dapat mengelola informasi lapangan, melakukan edit data lapangan, menambahkan lapangan baru, serta mengelola data cabang olahraga.
+
+<div align="center">
+<img src="docs/images/admin-kelola-lapangan.png" width="100%" alt="Kelola Lapangan">
+<p><i>Gambar 6. Kelola Lapangan</i></p>
+</div>
+
+---
+
+## 👥 Role dan Hak Akses
+
+ArenaJuara memiliki dua jenis pengguna dengan hak akses yang berbeda.
+
+| Fitur | Pelanggan | Admin |
 | :--- | :---: | :---: |
+| Melihat daftar lapangan | ✅ | ✅ |
 | Memilih cabang dan lapangan | ✅ | ✅ |
-| Membuat booking | ✅ | ✅ |
-| Melihat pembayaran dan struk booking | ✅ | ✅ |
-| Login panel admin | ❌ | ✅ |
-| Filter dashboard per cabang | ❌ | ✅ |
-| CRUD data cabang dan lapangan | ❌ | ✅ |
+| Melakukan booking | ✅ | - |
+| Melakukan pembayaran DP | ✅ | - |
+| Melihat struk booking | ✅ | ✅ |
+| Mengakses dashboard admin | ❌ | ✅ |
+| Mengelola data cabang | ❌ | ✅ |
+| Mengelola data lapangan | ❌ | ✅ |
+| Melihat data transaksi | ❌ | ✅ |
 | Memproses pelunasan | ❌ | ✅ |
-| Mencetak struk lunas | ❌ | ✅ |
-| Ekspor laporan Excel per cabang | ❌ | ✅ |
+| Melihat laporan keuangan | ❌ | ✅ |
+| Export laporan Excel | ❌ | ✅ |
 
 ---
 
-## Keamanan
+## 🔒 Keamanan Sistem
 
-- **Proteksi CSRF:** Form booking, pembayaran, pelunasan, dan CRUD dilindungi token CSRF Laravel (`@csrf`).
-- **Autentikasi dan Pembatasan Akses:** Halaman administrasi dan pengelolaan data dilindungi mekanisme autentikasi.
-- **Pencegahan SQL Injection dan XSS:** Menggunakan Eloquent ORM / Query Builder dan escaping otomatis pada Blade.
-- **Konfigurasi Sensitif:** Kredensial database disimpan dalam file `.env`.
-- **Git Ignore:** File environment dan binary lokal seperti `ngrok.exe` dikecualikan dari repository.
+Beberapa mekanisme keamanan yang digunakan dalam pengembangan aplikasi:
+
+1. **CSRF Protection** – Menggunakan token `@csrf` pada formulir untuk membantu mencegah serangan Cross-Site Request Forgery.
+2. **Autentikasi** – Membatasi akses halaman administrasi melalui proses login.
+3. **SQL Injection Prevention** – Menggunakan Eloquent ORM dan Query Builder Laravel.
+4. **XSS Protection** – Menggunakan escaping otomatis pada Blade Template.
+5. **Environment Configuration** – Menyimpan konfigurasi database dan informasi sensitif di file `.env`.
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
+
+Teknologi yang digunakan dalam pengembangan ArenaJuara:
 
 | Layer | Teknologi |
 | :--- | :--- |
-| Frontend | HTML5, Blade Template, Tailwind CSS, JavaScript, Vite |
-| Backend | PHP 8.x, Laravel Framework |
+| Frontend | HTML5, Blade Template, Tailwind CSS, JavaScript |
+| Backend | PHP 8.x, Laravel |
 | Database | MySQL |
-| Reporting | Ekspor Laporan Excel per Cabang |
-| Local Environment | Windows, XAMPP, VS Code, Git |
+| ORM | Eloquent ORM |
+| Build Tool | Vite, NPM |
+| Reporting | Excel Export |
+| Development Tools | VS Code, XAMPP, Composer |
+| Version Control | Git & GitHub |
 
 ---
 
-## Struktur Proyek
+## 📁 Struktur Proyek
+
+Struktur direktori utama aplikasi ArenaJuara:
 
 ```text
-booking-lapangan/
+Sistem-Booking-Lapangan/
 │
 ├── app/
 │   ├── Http/
@@ -169,13 +262,20 @@ booking-lapangan/
 │   │
 │   └── Models/
 │
+├── bootstrap/
+├── config/
+│
 ├── database/
 │   ├── migrations/
 │   └── seeders/
 │
 ├── public/
+│   ├── images/
+│   └── storage/
 │
 ├── resources/
+│   ├── css/
+│   ├── js/
 │   └── views/
 │       ├── admin/
 │       └── booking/
@@ -183,22 +283,33 @@ booking-lapangan/
 ├── routes/
 │   └── web.php
 │
-└── .gitignore
+├── storage/
+├── tests/
+├── .env.example
+├── .gitignore
+├── artisan
+├── composer.json
+├── package.json
+└── README.md
 ```
 
 ---
 
-## Menjalankan Secara Lokal
+## 🚀 Instalasi Lokal
 
-### Persyaratan
+Ikuti langkah berikut untuk menjalankan ArenaJuara di komputer lokal.
 
-- PHP >= 8.1
-- Composer
-- Node.js dan NPM
-- MySQL (XAMPP)
-- Git
+### 1. Persyaratan
 
-### 1. Clone Repository
+Pastikan sudah menginstal:
+
+- PHP minimal 8.1 (sesuaikan dengan versi Laravel proyek).
+- Composer.
+- Node.js dan NPM.
+- MySQL melalui XAMPP.
+- Git.
+
+### 2. Clone Repository
 
 ```bash
 git clone https://github.com/hadiwijoyodanu-oss/Sistem-Booking-Lapangan.git
@@ -206,27 +317,31 @@ git clone https://github.com/hadiwijoyodanu-oss/Sistem-Booking-Lapangan.git
 cd Sistem-Booking-Lapangan
 ```
 
-### 2. Install Dependensi
+### 3. Install Dependencies
 
 ```bash
 composer install
 
 npm install
-
-npm run build
 ```
 
-### 3. Konfigurasi Environment
+### 4. Konfigurasi Environment
+
+Salin file `.env.example` menjadi `.env`.
 
 ```bash
 cp .env.example .env
+```
 
+Kemudian buat application key:
+
+```bash
 php artisan key:generate
 ```
 
-### 4. Konfigurasi Database
+### 5. Konfigurasi Database
 
-Sesuaikan file `.env`:
+Buka file `.env`, lalu sesuaikan konfigurasi database MySQL.
 
 ```env
 DB_CONNECTION=mysql
@@ -237,62 +352,82 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-### 5. Migrasi Database
+Buat database dengan nama yang sama melalui phpMyAdmin.
+
+### 6. Migrasi Database
+
+Jalankan perintah:
 
 ```bash
 php artisan migrate --seed
 ```
 
-### 6. Jalankan Aplikasi
+Gunakan `--seed` apabila seeder proyek sudah tersedia dan memang diperlukan.
+
+### 7. Build Frontend
+
+```bash
+npm run build
+```
+
+### 8. Jalankan Aplikasi
 
 ```bash
 php artisan serve
 ```
 
-Buka browser:
+Aplikasi dapat dibuka melalui browser:
 
 ```text
 http://127.0.0.1:8000
 ```
 
-> [!TIP]
-> Pastikan Apache dan MySQL di XAMPP sudah aktif.
-
-> [!WARNING]
-> Jangan mengunggah file `.env` atau binary lokal seperti `ngrok.exe` ke repository publik.
+**Catatan:** Pastikan Apache dan MySQL pada XAMPP sudah aktif sebelum menjalankan aplikasi.
 
 ---
 
-## Push Perubahan ke GitHub
+## 📤 Push Perubahan ke GitHub
 
-```powershell
+Gunakan perintah berikut untuk memperbarui repository:
+
+```bash
 git pull origin main
 
 git add .
 
-git commit -m "Update fitur multi-cabang, dashboard admin, dan laporan ArenaJuara"
+git commit -m "Update dokumentasi ArenaJuara"
 
 git push origin main
 ```
 
 ---
 
-## Dokumentasi Proyek
+## 📚 Dokumentasi
 
-Dokumentasi proyek mencakup:
+Dokumentasi proyek ArenaJuara mencakup:
 
-- Source code aplikasi Laravel.
-- Dokumen perancangan sistem.
-- Diagram UML dan aset pendukung.
+- [x] Source code aplikasi Laravel.
+- [x] Dokumentasi tampilan pelanggan.
+- [x] Dokumentasi dashboard admin.
+- [x] Diagram arsitektur sistem.
+- [x] Dokumentasi fitur booking.
+- [x] Dokumentasi pembayaran DP.
+- [x] Manajemen cabang dan lapangan.
+- [x] Pengelolaan transaksi.
+- [x] Laporan keuangan dan ekspor Excel.
 
 ---
 
 <div align="center">
 
-### ArenaJuara
+## 🏟️ ArenaJuara
 
 **Main Nyaman, Booking Gampang!**
 
-Dibangun untuk mempermudah pengelolaan pemesanan lapangan olahraga dalam satu sistem terintegrasi.
+Dikembangkan untuk mempermudah pengelolaan dan pemesanan lapangan olahraga dalam satu platform.
+
+<br>
+
+⭐ Terima kasih telah mengunjungi repository ArenaJuara!
 
 </div>

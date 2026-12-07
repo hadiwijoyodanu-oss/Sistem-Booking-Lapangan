@@ -1,22 +1,25 @@
 <div align="center">
+
   <img src="docs/images/banner-arenajuara.png"
        width="100%"
        alt="ArenaJuara Banner">
 
+  <h2>Sistem Booking Lapangan Olahraga Multi-Cabang Berbasis Web</h2>
 
-    ### Sistem Booking Lapangan Olahraga Multi-Cabang Berbasis Web
+  <p><b>Main Nyaman, Booking Gampang!</b></p>
 
-    **Main Nyaman, Booking Gampang!**
+  <p>
+    Platform pemesanan lapangan olahraga yang memudahkan
+    pelanggan memilih lapangan, menentukan jadwal,
+    dan melakukan pembayaran secara online.
+  </p>
 
-    Platform pemesanan lapangan olahraga yang memudahkan pelanggan memilih lapangan, menentukan jadwal, dan melakukan pembayaran secara online.
+  <br>
 
-<br>
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active_Development-2EA44F?style=for-the-badge)
+  ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+  ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+  ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+  ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 </div>
 

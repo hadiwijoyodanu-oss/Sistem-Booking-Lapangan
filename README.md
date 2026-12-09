@@ -225,8 +225,8 @@ Proyek ArenaJuara dikembangkan secara berkelompok oleh tiga anggota. Pembagian t
 | No. | Nama Anggota | NPM | Job Description |
 | :---: | :--- | :---: | :--- |
 | 1 | Tiara Aulia Maharani | 202343501645 | **Frontend Developer** — Mengembangkan tampilan halaman pelanggan dan dashboard admin, mengatur komponen antarmuka menggunakan Blade dan Tailwind CSS, serta memastikan tampilan website mudah digunakan. |
-| 2 | Nama Anggota 2 *(isi nama)* | NPM *(isi NPM)* | **Backend Developer** — Mengembangkan logika aplikasi menggunakan Laravel, mengelola database MySQL, serta menangani fitur booking, transaksi, autentikasi, dan pengelolaan data. |
-| 3 | Nama Anggota 3 *(isi nama)* | NPM *(isi NPM)* | **UI/UX Designer & Quality Assurance** — Membantu merancang alur dan tampilan antarmuka, melakukan pengujian fitur, memeriksa kesesuaian fungsi aplikasi, serta menyusun dokumentasi proyek. |
+| 2 | Danu Hadiwijoyo | 202343501629 | **Backend Developer** — Mengembangkan logika aplikasi menggunakan Laravel, mengelola database MySQL, serta menangani fitur booking, transaksi, autentikasi, dan pengelolaan data. |
+| 3 | Filius Patris | 202343501636 | **UI/UX Designer & Quality Assurance** — Membantu merancang alur dan tampilan antarmuka, melakukan pengujian fitur, memeriksa kesesuaian fungsi aplikasi, serta menyusun dokumentasi proyek. |
 
 > **Catatan:** Nama dan NPM anggota kedua serta ketiga belum diberikan, jadi bagian tersebut disediakan sebagai placeholder. Silakan ganti dengan data anggota kelompok yang sebenarnya. Pembagian job description dapat disesuaikan dengan kontribusi masing-masing anggota.
 

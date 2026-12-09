@@ -8,7 +8,7 @@
 
 **Main Nyaman, Booking Gampang!**
 
-Platform pemesanan lapangan olahraga yang memudahkan pelanggan memilih lapangan, menentukan jadwal, dan melakukan pembayaran secara online.
+ArenaJuara adalah platform pemesanan lapangan olahraga berbasis web yang membantu pelanggan memilih cabang dan lapangan, menentukan jadwal, serta melakukan pembayaran uang muka secara online. Admin juga dapat mengelola data operasional dan memantau laporan transaksi melalui satu sistem.
 
 <br>
 
@@ -56,6 +56,7 @@ Sementara itu, admin dapat mengelola data cabang dan lapangan, memantau transaks
 - [Alur Sistem](#-alur-sistem)
 - [Tampilan Aplikasi](#-tampilan-aplikasi)
 - [Role dan Hak Akses](#-role-dan-hak-akses)
+- [Anggota Kelompok](#-anggota-kelompok)
 - [Keamanan Sistem](#-keamanan-sistem)
 - [Tech Stack](#-tech-stack)
 - [Struktur Proyek](#-struktur-proyek)
@@ -214,6 +215,20 @@ ArenaJuara memiliki dua jenis pengguna dengan hak akses yang berbeda.
 | Memproses pelunasan | ❌ | ✅ |
 | Melihat laporan keuangan | ❌ | ✅ |
 | Export laporan Excel | ❌ | ✅ |
+
+---
+
+## 👥 Anggota Kelompok
+
+Proyek ArenaJuara dikembangkan secara berkelompok oleh tiga anggota. Pembagian tanggung jawab dilakukan agar proses perancangan, pengembangan, dan dokumentasi aplikasi berjalan terarah.
+
+| No. | Nama Anggota | NPM | Job Description |
+| :---: | :--- | :---: | :--- |
+| 1 | Tiara Aulia Maharani | 202343501645 | **Frontend Developer** — Mengembangkan tampilan halaman pelanggan dan dashboard admin, mengatur komponen antarmuka menggunakan Blade dan Tailwind CSS, serta memastikan tampilan website mudah digunakan. |
+| 2 | Nama Anggota 2 *(isi nama)* | NPM *(isi NPM)* | **Backend Developer** — Mengembangkan logika aplikasi menggunakan Laravel, mengelola database MySQL, serta menangani fitur booking, transaksi, autentikasi, dan pengelolaan data. |
+| 3 | Nama Anggota 3 *(isi nama)* | NPM *(isi NPM)* | **UI/UX Designer & Quality Assurance** — Membantu merancang alur dan tampilan antarmuka, melakukan pengujian fitur, memeriksa kesesuaian fungsi aplikasi, serta menyusun dokumentasi proyek. |
+
+> **Catatan:** Nama dan NPM anggota kedua serta ketiga belum diberikan, jadi bagian tersebut disediakan sebagai placeholder. Silakan ganti dengan data anggota kelompok yang sebenarnya. Pembagian job description dapat disesuaikan dengan kontribusi masing-masing anggota.
 
 ---
 
